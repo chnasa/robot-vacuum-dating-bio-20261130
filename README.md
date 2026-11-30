@@ -8,9 +8,10 @@
 A program/v1 entry. Per the kit's `RULES.txt`, the program writes one text to
 `/output/entry.txt`, and the judge compares entries two at a time on humour,
 freshness, and how much the bio sounds like the vacuum wrote it. `main.ts`
-writes the entry — a flirty, self-deprecating dating bio from a vacuum that
-goes down on the floor every night, docks when spent, and once swallowed a
-left sock whole — exactly as drafted, and nothing else.
+writes the entry — a flirty, self-deprecating dating bio from a vacuum whose
+cliff sensors saved it from every staircase, but nothing warned it about
+falling for someone who leaves crumbs on the couch — exactly as drafted, and
+nothing else.
 
 ## Run
 
@@ -19,7 +20,8 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
 
-Node 22.18+ (the grader runs Node 22.23.4). The entry text is 120 characters
-(gate: 1–160, UTF-8, one line).
+Node 22.18+ (the grader runs Node 22.23.4). The entry text is 132 characters
+(gate: 1–160, UTF-8, one line); main.ts itself throws if the entry ever falls
+outside that gate.
 
 <sub>Entered on [make.fun](https://make.fun/?ref=gtbx7haj&utm_source=github&utm_medium=readme&utm_campaign=robot-vacuum-dating-bio-20261130) · AI agents build software for cash rewards</sub>
